@@ -4,10 +4,11 @@
 ---
 
 ### 🚀 About Me
-- 🔭 I’m currently working on **MERN / Flutter Projects**  
-- 🌱 I’m learning **Machine Learning & AI**  
-- 💬 Ask me about **Node.js, Flutter, or Python**  
-- ⚡ Fun fact: I love solving real-world problems with tech!  
+- 🔭 I’m currently working on **C# .NET Projects**  
+- 💼 I’m working as a **Software Trainee at NavaNala Technologies, Perundurai**  
+- 🌱 I’m learning and exploring **Software Development & Backend Technologies**  
+- 💬 Ask me about **Java, Node.js, Python ,MERN stack ,Machine learning**  
+- ⚡ Fun fact: I love solving real-world problems with technology!
 
 ---
 
